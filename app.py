@@ -11,8 +11,10 @@ st.set_page_config(
     page_icon="🧠"
 )
 
-st.title("AI Quiz Generator")
-st.write("Generate quizzes using Groq AI.")
+st.title("AI Quiz Generator v2.0")
+st.write("Generate intelligent quizzes on any topic.")
+st.caption("Developed by Sarfraz Rasheed")
+st.divider()
 
 api_key = os.getenv("GROQ_API_KEY")
 
